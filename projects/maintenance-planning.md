@@ -6,6 +6,8 @@
 
 I built a Python and Flask calendar for **10 inspection tools across three equipment families**. It compares proposed maintenance windows with scheduled activities and flags gaps in coverage or stale records.
 
+**[Watch the 42-second video](https://haitdong.github.io/ai-maintenance-planner/watch.html)** · **[Try the interactive demo](https://haitdong.github.io/ai-maintenance-planner/)** · [Project repository](https://github.com/haitdong/ai-maintenance-planner)
+
 ## How the planner handles uncertainty
 
 | What the calendar finds | What an engineer can conclude |

@@ -6,7 +6,7 @@ I work on the optical tools that inspect photomasks before they reach the wafer 
 
 [Portfolio](https://haitdong.github.io/) · [Résumé (PDF)](https://haitdong.github.io/Hai-Dong-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/haitdong/) · [Google Scholar](https://scholar.google.com/citations?user=Ezh7mXgAAAAJ&hl=en)
 
-## Featured project
+## Featured projects
 
 <a href="https://haitdong.github.io/photomask-inspection-fpsr/watch.html"><img align="right" width="288" src="https://raw.githubusercontent.com/haitdong/photomask-inspection-fpsr/main/showcase.gif" alt="Watch a photomask inspection in the 42-second video"></a>
 
@@ -18,12 +18,21 @@ A successful retry can hide a failed inspection. I combined tool logs with manuf
 
 <br clear="all">
 
+<a href="https://haitdong.github.io/ai-maintenance-planner/watch.html"><img align="right" width="288" src="https://raw.githubusercontent.com/haitdong/ai-maintenance-planner/main/showcase.gif" alt="Watch the AI planner check a sample maintenance calendar"></a>
+
+### [AI maintenance planner for inspection tools](https://github.com/haitdong/ai-maintenance-planner)
+
+A blank calendar can hide missing records. I built a Python and Flask planner for 10 inspection tools across three equipment families. A read-only AI assistant checks the same scheduling rules as the calendar and links each answer to the source activities.
+
+**[Watch 42 seconds](https://haitdong.github.io/ai-maintenance-planner/watch.html)** · **[Try the demo](https://haitdong.github.io/ai-maintenance-planner/)** · [Python example](https://github.com/haitdong/ai-maintenance-planner/blob/main/example/planner.py)
+
+<br clear="all">
+
 ## Selected engineering work
 
 | Project | What I built |
 | --- | --- |
 | [Defect screening](https://github.com/haitdong/haitdong/blob/main/projects/defect-screening.md) | A computer vision prototype that uses DINOv2 image features to flag defects for human review. |
-| [Maintenance planning](https://github.com/haitdong/haitdong/blob/main/projects/maintenance-planning.md) | A Python and Flask calendar that distinguishes a scheduling conflict from missing records across 10 inspection tools. |
 | [Optical tool qualification](https://haitdong.github.io/#experience) | Tests for plate handling, particle contamination and laser stability before tools entered production. |
 
 ## Research and education
